@@ -9,12 +9,25 @@ __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
+.mypy_cache/
+.ruff_cache/
 
 # Secrets and local configuration
 .env
 
 # Logs
 *.log
+
+# Local databases and generated ML artifacts
+*.db
+*.sqlite3
+artifacts/
+reports/generated/
+
+# Packaging output
+build/
+dist/
+*.egg-info/
 
 # Operating-system files
 .DS_Store

@@ -1,0 +1,61 @@
+ticket_id,text,category,priority,sentiment
+1,"I paid for Pro but my account still shows the free plan",billing,high,frustrated
+2,"My credit card was charged twice for the same invoice",billing,high,angry
+3,"Payment failed when I tried to renew my subscription",billing,medium,frustrated
+4,"How can I download a copy of my latest invoice?",billing,low,neutral
+5,"Please explain the charges on this month's bill",billing,low,neutral
+6,"I need to update the card used for future payments",billing,medium,neutral
+7,"My refund has not arrived after ten business days",billing,high,frustrated
+8,"Can I switch from monthly to annual billing?",billing,low,neutral
+9,"The discount code is not accepted at checkout",billing,medium,frustrated
+10,"Thank you for quickly correcting my invoice",billing,low,positive
+11,"Tax was added even though our organization is exempt",billing,medium,frustrated
+12,"Cancel my subscription and confirm the final charge",billing,medium,neutral
+13,"The application crashes every time I open reports",technical,high,frustrated
+14,"Our production server is down and nobody can work",technical,high,angry
+15,"The dashboard stays blank after the latest update",technical,medium,frustrated
+16,"How do I clear the application cache?",technical,low,neutral
+17,"File uploads stop at ninety percent",technical,medium,frustrated
+18,"The mobile app is running slowly on Android",technical,medium,neutral
+19,"Data disappeared after I synchronized my devices",technical,high,angry
+20,"The API returns a five hundred error for every request",technical,high,frustrated
+21,"Where can I find the desktop application logs?",technical,low,neutral
+22,"Everything works perfectly after the patch",technical,low,positive
+23,"Notifications arrive several hours late",technical,medium,frustrated
+24,"The export button does nothing in Firefox",technical,medium,neutral
+25,"I cannot log in even though my password is correct",account,high,frustrated
+26,"Please help me reset my forgotten password",account,medium,neutral
+27,"The verification email never arrived",account,medium,frustrated
+28,"How can I change the email on my profile?",account,low,neutral
+29,"Please delete my account and personal information",account,medium,neutral
+30,"My account was locked after too many attempts",account,high,frustrated
+31,"I need to invite another teammate to our workspace",account,low,neutral
+32,"The new user invitation link has expired",account,medium,frustrated
+33,"Thanks for helping me restore access to my account",account,low,positive
+34,"I cannot remove a former employee from the team",account,high,frustrated
+35,"How do I change my display name and avatar?",account,low,neutral
+36,"Single sign-on redirects me back to the login page",account,high,frustrated
+37,"Please add a dark mode to the dashboard",feature_request,low,positive
+38,"It would be useful to export reports as PDF files",feature_request,low,neutral
+39,"Can you add support for multiple currencies?",feature_request,low,neutral
+40,"We need an audit log before our company can upgrade",feature_request,medium,neutral
+41,"Please add keyboard shortcuts for common actions",feature_request,low,positive
+42,"I would like a calendar view for scheduled tasks",feature_request,low,neutral
+43,"Could the API support bulk ticket updates?",feature_request,medium,neutral
+44,"Please integrate the product with Microsoft Teams",feature_request,medium,positive
+45,"A custom dashboard would make the product much better",feature_request,low,positive
+46,"We urgently need role-based permissions for compliance",feature_request,high,frustrated
+47,"Can saved searches be shared with the whole team?",feature_request,low,neutral
+48,"Please add automatic weekly usage reports",feature_request,low,positive
+49,"Someone I do not recognize signed in to my account",security,high,angry
+50,"I think my account was hacked last night",security,high,frustrated
+51,"A user can see data belonging to another company",security,high,angry
+52,"How can I enable two-factor authentication?",security,medium,neutral
+53,"Please rotate all active API keys immediately",security,high,frustrated
+54,"We received a suspicious password reset email",security,high,frustrated
+55,"Where can I review recent account activity?",security,medium,neutral
+56,"Our security scan reports an exposed endpoint",security,high,angry
+57,"Thank you for resolving the security alert so quickly",security,medium,positive
+58,"How long are audit and access logs retained?",security,low,neutral
+59,"An employee accidentally shared a secret token",security,high,frustrated
+60,"Can administrators require stronger passwords?",security,medium,neutral

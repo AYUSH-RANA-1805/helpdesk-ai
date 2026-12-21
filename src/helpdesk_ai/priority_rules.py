@@ -1,6 +1,5 @@
 """Predict ticket priority with reusable keyword rules."""
 
-
 HIGH_PRIORITY_KEYWORDS = [
     "production",
     "server down",

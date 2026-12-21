@@ -1,6 +1,5 @@
 """Store and process multiple support tickets."""
 
-
 tickets = [
     {
         "ticket_id": 101,
@@ -40,12 +39,7 @@ for ticket in tickets:
     if not ticket["is_resolved"]:
         open_ticket_count = open_ticket_count + 1
 
-    print(
-        f"#{ticket['ticket_id']} | "
-        f"{ticket['category']} | "
-        f"{ticket['priority']} | "
-        f"{status}"
-    )
+    print(f"#{ticket['ticket_id']} | {ticket['category']} | {ticket['priority']} | {status}")
     print(f"  {ticket['text']}")
 
     if ticket["priority"] == "high":

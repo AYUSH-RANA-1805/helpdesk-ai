@@ -1,6 +1,5 @@
 """Represent one support ticket using basic Python values."""
 
-
 ticket_id = 142
 customer_name = "Aarav"
 support_agent = "Unassigned"
