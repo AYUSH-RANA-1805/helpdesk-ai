@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="HelpDesk AI support-ticket analysis dashboard" />
+    <title>HelpDesk AI</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">INTELLIGENT SUPPORT OPERATIONS</p>
+        <h1>HelpDesk <span>AI</span></h1>
+        <p class="subtitle">Classify, prioritize, retrieve guidance, and respond—with every decision visible.</p>
+      </div>
+      <div id="health" class="health">Checking system…</div>
+    </header>
+
+    <main>
+      <section class="panel composer">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">NEW REQUEST</p>
+            <h2>Analyze a support ticket</h2>
+          </div>
+          <span class="step">01</span>
+        </div>
+        <form id="ticket-form">
+          <label for="ticket-text">Customer issue</label>
+          <textarea id="ticket-text" minlength="5" maxlength="5000" required
+            placeholder="Example: I paid for Pro but my account still shows the free plan."></textarea>
+          <div class="form-row">
+            <small>Do not enter passwords, tokens, or complete payment-card details.</small>
+            <button type="submit">Analyze ticket</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="analysis" class="panel analysis hidden" aria-live="polite">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">MODEL OUTPUT</p>
+            <h2>Ticket <span id="ticket-number"></span></h2>
+          </div>
+          <span class="step">02</span>
+        </div>
+        <div class="prediction-grid">
+          <article><span>Category</span><strong id="category"></strong><small id="category-confidence"></small></article>
+          <article><span>Priority</span><strong id="priority"></strong><small id="priority-confidence"></small></article>
+          <article><span>Sentiment</span><strong id="sentiment"></strong><small id="sentiment-confidence"></small></article>
+        </div>
+        <div class="response-block">
+          <p class="kicker">SUGGESTED RESPONSE</p>
+          <p id="suggested-response"></p>
+          <p id="related-document" class="source"></p>
+        </div>
+      </section>
+
+      <section class="split-grid">
+        <article class="panel">
+          <div class="section-heading compact">
+            <div><p class="kicker">QUEUE</p><h2>Recent tickets</h2></div>
+            <button id="refresh-tickets" class="secondary" type="button">Refresh</button>
+          </div>
+          <div id="ticket-list" class="ticket-list"><p class="muted">No tickets yet.</p></div>
+        </article>
+
+        <article class="panel assistant-panel">
+          <div class="section-heading compact">
+            <div><p class="kicker">EMPLOYEE COPILOT</p><h2>Ask the assistant</h2></div>
+            <span class="step">03</span>
+          </div>
+          <form id="assistant-form">
+            <label for="assistant-question">Question</label>
+            <input id="assistant-question" minlength="3" required
+              placeholder="Why was ticket #1 classified as high priority?" />
+            <button type="submit">Ask with tools</button>
+          </form>
+          <div id="assistant-answer" class="assistant-answer muted">Answers will cite database records or internal guides.</div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>HelpDesk AI v1.0</span>
+      <a href="/docs">API documentation</a>
+      <a href="/metrics">Metrics</a>
+    </footer>
+    <div id="toast" class="toast hidden" role="alert"></div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
