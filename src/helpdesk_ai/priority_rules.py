@@ -1,27 +1,45 @@
-"""Predict ticket priority with simple keyword rules."""
+"""Predict ticket priority with reusable keyword rules."""
 
 
-print("HelpDesk AI - Rule-Based Priority Checker")
+HIGH_PRIORITY_KEYWORDS = [
+    "production",
+    "server down",
+    "data loss",
+    "security breach",
+    "hacked",
+]
 
-ticket_text = input("Describe the customer's issue: ").strip()
+MEDIUM_PRIORITY_KEYWORDS = ["payment", "subscription"]
 
-if ticket_text == "":
-    print("A ticket description is required.")
-else:
+
+def predict_priority(ticket_text: str) -> str:
+    """Return a priority label based on keywords in a ticket description."""
     normalized_text = ticket_text.lower()
 
-    if (
-        "production" in normalized_text
-        or "server down" in normalized_text
-        or "data loss" in normalized_text
-        or "security breach" in normalized_text
-        or "hacked" in normalized_text
-    ):
-        priority = "high"
-    elif "payment" in normalized_text or "subscription" in normalized_text:
-        priority = "medium"
-    else:
-        priority = "low"
+    for keyword in HIGH_PRIORITY_KEYWORDS:
+        if keyword in normalized_text:
+            return "high"
 
+    for keyword in MEDIUM_PRIORITY_KEYWORDS:
+        if keyword in normalized_text:
+            return "medium"
+
+    return "low"
+
+
+def main() -> None:
+    """Ask for a ticket description and display its predicted priority."""
+    print("HelpDesk AI - Rule-Based Priority Checker")
+    ticket_text = input("Describe the customer's issue: ").strip()
+
+    if not ticket_text:
+        print("A ticket description is required.")
+        return
+
+    priority = predict_priority(ticket_text)
     print(f"Ticket: {ticket_text}")
     print(f"Predicted priority: {priority}")
+
+
+if __name__ == "__main__":
+    main()
