@@ -49,7 +49,7 @@ where = ["src"]
 helpdesk_ai = ["static/*"]
 
 [tool.pytest.ini_options]
-addopts = "-q --strict-markers --disable-warnings --basetemp=work/pytest-tmp"
+addopts = "-q --strict-markers --disable-warnings --basetemp=.pytest-tmp"
 testpaths = ["tests"]
 filterwarnings = [
     "ignore:Using `httpx` with `starlette.testclient` is deprecated:starlette.exceptions.StarletteDeprecationWarning",
